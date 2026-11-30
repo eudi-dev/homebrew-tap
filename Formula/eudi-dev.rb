@@ -2,13 +2,13 @@
 # frozen_string_literal: true
 
 # Homebrew formula for eudi-dev, published to the eudi-dev/homebrew-tap
-# repository by the release workflow. 3.12.0 (without the leading v) and
-# 89c62ac767070e52fa9cdec0c97fa5b1b20d7501d37e722366cbf8e6cc3aa78c are filled in per release.
+# repository by the release workflow. 3.13.0 (without the leading v) and
+# c09c15158c45a9f434529f74eb1c9ab277d9b8a46519acbeb2cd9c112abd5142 are filled in per release.
 class EudiDev < Formula
   desc "Test Wallet and Developer toolkit for the EUDI ecosystem"
   homepage "https://github.com/eudi-dev/eudi-dev"
-  url "https://github.com/eudi-dev/eudi-dev/archive/refs/tags/v3.12.0.tar.gz"
-  sha256 "89c62ac767070e52fa9cdec0c97fa5b1b20d7501d37e722366cbf8e6cc3aa78c"
+  url "https://github.com/eudi-dev/eudi-dev/archive/refs/tags/v3.13.0.tar.gz"
+  sha256 "c09c15158c45a9f434529f74eb1c9ab277d9b8a46519acbeb2cd9c112abd5142"
   license "Apache-2.0"
   head "https://github.com/eudi-dev/eudi-dev.git", branch: "main"
 
